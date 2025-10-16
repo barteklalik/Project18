@@ -1,0 +1,30 @@
+body {
+    text-align: center;
+    margin: 40px;
+}
+
+.box {
+    color: white;
+    margin: 10px auto;
+    display: block;
+    font-size: 20px;
+}
+
+.pierwszy {
+    width: 300px;
+    height: 200px;
+    background-color: crimson;
+}
+
+.drugi {
+    width: 50%;
+    height: 150px;
+    background-color: royalblue;
+}
+
+.trzeci {
+    width: 100%;
+    max-width: 600px;
+    height: 100px;
+    background-color: seagreen;
+}
